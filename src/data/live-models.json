@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-11-28T01:47:36.032Z",
+  "syncedAt": "2026-11-29T01:46:53.797Z",
   "totalTrackedOnOpenRouter": 476,
   "overrides": {
     "claude-4-sonnet": {
@@ -16,8 +16,8 @@
     },
     "deepseek-r1-0528": {
       "sourceModelId": "deepseek/deepseek-r1-0528",
-      "inputPrice": 0.571,
-      "outputPrice": 2.286,
+      "inputPrice": 0.5,
+      "outputPrice": 2.18,
       "contextK": 164
     },
     "gpt-4.1": {
