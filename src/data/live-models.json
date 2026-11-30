@@ -1,6 +1,6 @@
 {
-  "syncedAt": "2026-11-29T01:46:53.797Z",
-  "totalTrackedOnOpenRouter": 476,
+  "syncedAt": "2026-11-30T01:53:15.617Z",
+  "totalTrackedOnOpenRouter": 475,
   "overrides": {
     "claude-4-sonnet": {
       "sourceModelId": "anthropic/claude-sonnet-4.6",
