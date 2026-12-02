@@ -1,6 +1,6 @@
 {
-  "syncedAt": "2026-12-01T02:30:07.426Z",
-  "totalTrackedOnOpenRouter": 472,
+  "syncedAt": "2026-12-02T02:49:54.548Z",
+  "totalTrackedOnOpenRouter": 468,
   "overrides": {
     "claude-4-sonnet": {
       "sourceModelId": "anthropic/claude-sonnet-4.6",
@@ -9,7 +9,7 @@
       "contextK": 1000
     },
     "gemini-2.5-pro": {
-      "sourceModelId": "google/gemini-2.5-pro",
+      "sourceModelId": "google/gemini-2.5-pro-preview",
       "inputPrice": 1.25,
       "outputPrice": 10,
       "contextK": 1049
@@ -27,9 +27,9 @@
       "contextK": 1048
     },
     "gemini-2.5-flash": {
-      "sourceModelId": "google/gemini-2.5-flash",
-      "inputPrice": 0.3,
-      "outputPrice": 2.5,
+      "sourceModelId": "google/gemini-2.5-flash-lite",
+      "inputPrice": 0.1,
+      "outputPrice": 0.4,
       "contextK": 1049
     },
     "deepseek-v3": {
