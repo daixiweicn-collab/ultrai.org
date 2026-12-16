@@ -1,6 +1,6 @@
 {
-  "syncedAt": "2026-12-15T02:10:55.574Z",
-  "totalTrackedOnOpenRouter": 469,
+  "syncedAt": "2026-12-16T01:38:36.870Z",
+  "totalTrackedOnOpenRouter": 473,
   "overrides": {
     "claude-4-sonnet": {
       "sourceModelId": "anthropic/claude-sonnet-4.6",
@@ -34,8 +34,8 @@
     },
     "deepseek-v3": {
       "sourceModelId": "deepseek/deepseek-chat",
-      "inputPrice": 0.32,
-      "outputPrice": 0.89,
+      "inputPrice": 0.257,
+      "outputPrice": 1.029,
       "contextK": 164
     },
     "qwen-3-235b": {
